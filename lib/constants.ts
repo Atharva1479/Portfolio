@@ -6,20 +6,20 @@ const EMAIL = `${_e[0]}@${_e[1]}`;
 
 export const PERSONAL_INFO = {
   name: "Atharva Jamdar",
-  role: "Full Stack Developer",
-  roleSecondary: "AI Engineer",
+  role: "AI Engineer",
+  roleSecondary: "Full Stack Developer",
   location: "Pune, India",
   email: EMAIL,
-  resume: "https://drive.google.com/file/d/12Nx9Imb5k6CWipLgnGrB4E6oFJOP8XeQ/view?usp=drive_link",
+  resume: "https://drive.google.com/file/d/1tdfNYSWW6HgFzRKDSQcApwolY4FTqn9U/view?usp=drive_link",
   terminalIntro: {
     cmd: "> npm run dev",
-    response: "Initializing Project... Setup complete. Specializing in scalable full-stack architecture and AI integration.",
-    tagline: "Building scalable applications and AI-powered solutions that turn complex problems into production-ready products. ",
+    response: "Initializing Project... Setup complete. Specializing in production-grade GenAI, agentic systems and enterprise AI automation.",
+    tagline: "Building secure, scalable GenAI and agentic AI solutions that turn complex business problems into production-ready products. ",
     latency_humor: "O(1) complexity preferred"
   },
   aboutJson: {
-    current_focus: "Backend Development, RAG Systems, Agentic AI",
-    core_stack: ["LangChain", "LangGraph", "Spring Boot", "VectorDB"],
+    current_focus: "Enterprise GenAI, Multi-Agent Systems, RAG, AI Security",
+    core_stack: ["Python", "FastAPI", "LangChain", "LangGraph", "Azure OpenAI"],
     mission_objective: "Building scalable, user-centric applications.",
     latency_tolerance: "Optimized for High Performance"
   }
@@ -28,9 +28,9 @@ export const PERSONAL_INFO = {
 export const ABOUT = {
   imageUrl: "/MyImage.png",
   bioParagraphs: [
-    "I'm a *Full-Stack* *Developer* and *AI* *Engineer* passionate about creating scalable, intelligent applications that solve real-world problems.",
-    "My expertise lies in combining modern web technologies with *Generative* *AI* and *Agentic* *AI* to build intelligent, reliable, and user-focused solutions.",
-    "I enjoy designing end-to-end systems from concept to implementation that integrate *LLMs*, *automation*, and *modern* *web* *architectures* to create meaningful impact."
+    "I'm an *AI* *Engineer* with *1.7+* *years* of experience building and deploying production-grade *Generative* *AI*, *Agentic* *AI*, *RAG* and *LLM* solutions for real-world enterprises.",
+    "My expertise lies in *multi-agent* *orchestration*, *intelligent* *document* *processing*, and *AI-driven* *business* *process* *automation*, backed by solid full-stack engineering with Python, FastAPI, Spring Boot and React.",
+    "I care about building AI that is *secure*, *measurable*, and *reliable*, with PII redaction, guardrails, human-in-the-loop review and evaluation suites built in from day one."
   ]
 };
 
@@ -38,8 +38,8 @@ export const SKILLS: SkillCategory[] = [
   {
     name: "Generative AI & Agents",
     skills: [
-      "LangChain", "LangGraph", "CrewAI", "Pydantic AI", "LLM APIs", "RAG Pipelines",
-      "Prompt Engineering", "Embeddings", "Cohere Reranking", "Autonomous Agents", "Tool Integration", "Memory Management"
+      "LangChain", "LangGraph", "LangSmith", "CrewAI", "MCP", "Azure OpenAI", "RAG Pipelines", "Prompt Engineering",
+      "Embeddings", "Multi-Agent Orchestration", "Ragas", "DeepEval", "Presidio (PII)", "Speech (STT/TTS)"
     ],
     icon: "Brain"
   },
@@ -50,18 +50,18 @@ export const SKILLS: SkillCategory[] = [
   },
   {
     name: "Backend Infrastructure",
-    skills: ["Spring Boot", "FastAPI", "REST / gRPC / GraphQL", "Redis", "OAuth2 / JWT", "Microservices"],
+    skills: ["FastAPI", "Spring Boot", "Celery", "Pydantic", "Pytest", "REST / gRPC / GraphQL", "Redis", "OAuth2 / JWT", "Microservices"],
     icon: "Server"
   },
   {
     name: "Data Persistence & State",
-    skills: ["MySQL", "PostgreSQL", "MongoDB", "SQLite", "Pinecone", "FAISS", "pgvector"],
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Pinecone", "Qdrant", "Neo4j", "FAISS", "Chroma", "Weaviate"],
     icon: "Database"
   },
   {
     name: "System Ops & Ecosystem",
     skills: [
-      "AWS (EC2, S3, Lambda)", "Azure", "Docker", "Kubernetes", "Jenkins", "CI/CD", "Git", "Postman", "Jira", "Linux", "Java 8+", "Python"
+      "Azure (Container Apps, Key Vault, PostgreSQL, Foundry)", "AWS", "Docker", "Kubernetes", "CI/CD", "Langfuse", "Git", "Postman", "Jira", "Linux", "Python", "Java", "SQL"
     ],
     icon: "Cloud"
   }
@@ -69,12 +69,91 @@ export const SKILLS: SkillCategory[] = [
 
 export const PROJECTS: Project[] = [
   {
+    title: "GitHired",
+    slug: "githired",
+    date: "Jun 2026",
+    description: [
+      "Architected GitHired, an AI-native career operating system unifying job discovery, ATS optimization, interview preparation, referral management, and application tracking, aggregating opportunities from 20+ job platforms and reducing manual effort by 60%.",
+      "Built Jarvis, an autonomous voice AI agent on a LangGraph tool-calling agent with conversational memory and workflow execution, Groq Whisper STT in, ElevenLabs TTS out, with mood-aware, human-feeling replies. It automates 5+ career workflows (application tracking, referrals, follow-ups, interview prep, career guidance) and cuts repetitive user actions by 70%.",
+      "Engineered the agent stack for production: an LLM gateway with Gemini / Groq / Ollama fallback, LangSmith tracing, safety-first guardrails, and human-confirmed write actions, alongside an ML-powered ATS scorer (Word2Vec + MiniLM) and a gamification layer."
+    ],
+    tech: ["LangChain", "LangGraph", "Groq", "Gemini API", "ElevenLabs", "FastAPI", "Next.js", "PostgreSQL", "Docker"],
+    links: {
+      demo: "N/A",
+      code: "https://github.com/Atharva1479/GitHired"
+    },
+    featured: true,
+    status: "completed",
+    image: "/githired.png",
+    details: {
+      overview: "GitHired is an AI-native career operating system for developers, and its centrepiece is Jarvis, an autonomous voice AI agent. Jarvis is a LangGraph tool-calling agent that you can talk to or type to: it reads your live job-search pipeline, remembers what has been happening, executes workflows on your behalf (tracking applications, drafting referral and follow-up messages, preparing you for interviews, planning your day) and answers in a warm, human voice that adapts to your mood. Around the agent sits a full platform, fresh job discovery across 20+ platforms, a Kanban application pipeline, referral tracking, an ML-powered ATS resume scorer, AI mock interviews, study plans, DSA practice and gamification, all driven by a provider-agnostic LLM gateway so every AI feature keeps working when a model is down or rate-limited.",
+      whyBuilt: [
+        "Job hunting is fragmented across spreadsheets, tabs and reminders. I wanted one agent that actually does the busywork instead of just showing stats.",
+        "Most voice assistants read numbers back like a bot. Job searching is slow and full of rejection, so I wanted an agent that behaves like a kind, attentive friend who knows your pipeline, notices effort and knows when to say 'go rest'.",
+        "I wanted to build a real production agent: tool calling, memory, guardrails, tracing and fallbacks, not a demo chatbot.",
+        "Free-tier LLM quotas break features at the worst time; a gateway with automatic fallback to a local model was a deliberate reliability decision."
+      ],
+      features: [
+        "Jarvis Voice Agent: speak or type; Groq Whisper transcribes, a LangGraph agent reasons and calls tools, ElevenLabs speaks the reply. Automates 5+ career workflows and cuts repetitive user actions by 70%",
+        "LangGraph tool-calling agent: a ReAct-style graph with tools over the user's applications, referrals, quests and drafts, conversational memory, and a wall-clock budget so voice turns stay responsive",
+        "Human-in-the-loop writes: any action that changes data goes through a confirmation protocol, so the agent can act autonomously without acting recklessly",
+        "Human-persona layer: memory of recent rejections, progress and gaps since your last visit; rule-based mood detection (distressed, low, anxious, frustrated, excited); time-of-day awareness; milestone celebrations; break and check-in nudges with cooldowns; strict honesty rules (never claims to be human)",
+        "Mood-driven voice delivery: ElevenLabs stability, speed and style adapt to the detected mood, with speech-ready text preparation (symbols, markdown, long sentences)",
+        "Safety-first guardrails: a crisis-detection gate always takes precedence and suppresses every persona block; user-authored text is sanitised and treated as data, never instructions",
+        "LLM Gateway: one provider-neutral layer over Gemini, Groq and Ollama with automatic Ollama fallback, per-user provider choice, normalised tool calls, token/cost tracking and provider-labelled metrics",
+        "LangSmith observability: agent turns, tool calls and model/provider metadata traced for debugging and evaluation",
+        "ATS Resume Scorer: ML engine scoring across 8 dimensions using Word2Vec and MiniLM sentence embeddings, plus AI feedback and resume tailoring",
+        "Job platform: fresh-job finder across 20+ sources, Kanban pipeline, referral tracker, AI mock interviews, study plans, DSA practice and a gamification layer (XP, quests, streaks)"
+      ],
+      techCategories: [
+        { name: "Agents & Orchestration", items: ["LangGraph", "LangChain", "Tool Calling", "Conversational Memory", "Human-in-the-loop Confirmations"] },
+        { name: "Observability & Evals", items: ["LangSmith", "Prometheus metrics", "structlog", "pytest persona / tone evals"] },
+        { name: "LLM Gateway", items: ["Google Gemini 2.5 Flash", "Groq", "Ollama / llama3", "Provider fallback chain"] },
+        { name: "Voice AI", items: ["Groq Whisper STT", "ElevenLabs TTS", "Mood-based delivery presets"] },
+        { name: "ML (ATS)", items: ["scikit-learn", "Word2Vec", "MiniLM sentence embeddings"] },
+        { name: "Backend", items: ["Python 3.12", "FastAPI", "asyncpg", "Alembic", "APScheduler"] },
+        { name: "Frontend", items: ["Next.js 14 App Router", "TypeScript", "Tailwind CSS", "TanStack Query v5"] },
+        { name: "Data & Infra", items: ["PostgreSQL 16", "Docker", "Google OAuth 2.0", "Resend"] }
+      ],
+      challenges: [
+        {
+          title: "Challenge: Making a voice agent feel human, not robotic",
+          description: "The first version read stats like a bot, and the live agent and greeting flow had drifted into two different personas. I unified them into one persona source of truth and layered on deterministic memory, mood, time-awareness, milestone and care modules, all rule-based with zero extra LLM calls, so the voice path stays inside its latency budget."
+        },
+        {
+          title: "Challenge: Safe autonomy for an agent that writes data",
+          description: "An agent that can edit your pipeline must not hallucinate actions or be steered by user-authored text. Writes go through a confirmation protocol, crisis detection always overrides the persona, and company/role strings are sanitised and rendered as labelled data blocks rather than instructions."
+        },
+        {
+          title: "Challenge: Provider quotas and inconsistent fallbacks",
+          description: "Each feature hand-rolled its own 'try Gemini, then Ollama' logic, and the LangGraph agent had three near-identical nested retry blocks. I built an LLM gateway with neutral request/response types, a shared error taxonomy and one fallback chain; the agent now loops over the gateway's chat models, and every feature honours the configured provider."
+        },
+        {
+          title: "Challenge: Voice latency across STT → agent → TTS",
+          description: "Three network hops plus tool calls leave little room on a voice turn. I capped the agent with a wall-clock budget, kept persona logic deterministic, and prepared text for speech (symbols, markdown, long sentences) so TTS output is natural without extra round-trips."
+        }
+      ],
+      impact: [
+        "Architected an AI-native career OS aggregating opportunities from 20+ job platforms and reducing manual effort by 60%",
+        "Jarvis automates 5+ career workflows end to end and reduces repetitive user actions by 70%",
+        "Production-style agent engineering: LangGraph tool calling, LangSmith tracing, human-confirmed writes, safety gating and a multi-provider LLM gateway with automatic fallback",
+        "Removed duplicated provider logic across ATS, interview, DSA, study, drafts and the agent, so one setting switches every AI feature between Gemini, Groq and local Ollama"
+      ],
+      futurePlans: [
+        "Run live tone and persona evaluations against a stronger model and track the pass rate over time",
+        "Add interview-date tracking so Jarvis can ask how an interview went and prep you beforehand",
+        "Browser extension to auto-populate the tracker when applying on job boards",
+        "Team / cohort mode: shared study plans and XP leaderboards"
+      ]
+    }
+  },
+  {
     title: "Enterprise POS System",
     slug: "enterprise-pos-system",
     date: "Feb 2025",
     description: [
       "A complete enterprise-grade Point of Sale system featuring multi-role dashboards, real-time analytics, and scalable architecture.",
-      "Provided a unified platform with three role-based interfaces — cashier terminal, branch manager dashboard, and store admin panel — enabling smooth operations across single and multi-location stores.",
+      "Provided a unified platform with three role-based interfaces (cashier terminal, branch manager dashboard, and store admin panel), enabling smooth operations across single and multi-location stores.",
       "Enabled data-driven decision making through real-time analytics, sales trends, payment breakdowns, and KPI dashboards, while supporting secure multi-gateway digital payments."
     ],
     tech: ["React", "Spring Boot", "MySQL", "shadcn/ui", "Docker", "Razorpay"],
@@ -86,15 +165,15 @@ export const PROJECTS: Project[] = [
     status: "building",
     image: "/pos-system.png",
     details: {
-      overview: "Enterprise POS System is a complete, production-grade Point of Sale platform designed for retail businesses of all sizes. It provides a unified system with three role-based interfaces — cashier terminal, branch manager dashboard, and store admin panel — enabling smooth operations across single and multi-location stores. The system supports real-time analytics, multi-gateway digital payments, and scalable architecture.",
+      overview: "Enterprise POS System is a complete, production-grade Point of Sale platform designed for retail businesses of all sizes. It provides a unified system with three role-based interfaces (cashier terminal, branch manager dashboard, and store admin panel), enabling smooth operations across single and multi-location stores. The system supports real-time analytics, multi-gateway digital payments, and scalable architecture.",
       whyBuilt: [
         "Most POS solutions are either too expensive or lack multi-role support for growing businesses.",
         "Wanted to build an end-to-end system that handles billing, inventory, and analytics in one place.",
-        "Needed hands-on experience with enterprise patterns — role-based access, real-time dashboards, and payment integration.",
+        "Needed hands-on experience with enterprise patterns, role-based access, real-time dashboards, and payment integration.",
         "Saw an opportunity to apply Spring Boot microservice patterns at scale."
       ],
       features: [
-        "Multi-role dashboards: Cashier, Branch Manager, Store Admin — each with tailored interfaces",
+        "Multi-role dashboards: Cashier, Branch Manager, Store Admin, each with tailored interfaces",
         "Real-time analytics with sales trends, payment breakdowns, and KPI dashboards",
         "Secure multi-gateway digital payments via Razorpay and UPI",
         "Inventory management with low-stock alerts and batch operations",
@@ -131,80 +210,6 @@ export const PROJECTS: Project[] = [
     }
   },
   {
-    title: "GitHired",
-    slug: "githired",
-    date: "Jun 2026",
-    description: [
-      "Built a full-stack job-search platform for developers that consolidates every step of the hunt — finding fresh jobs, tracking applications, scoring resumes with ML, practicing DSA, and running AI-powered mock interviews — into one cohesive workflow.",
-      "Integrated an ML-powered ATS Resume Scorer across 8 dimensions using Word2Vec and MiniLM sentence embeddings, and an AI Voice Agent (Pilot) powered by Gemini + ElevenLabs TTS + Groq Whisper STT that reads your pipeline and surfaces the highest-leverage actions for the day.",
-      "Designed a gamification layer with XP, levels, daily quests, streak freeze tokens, and achievements to keep job seekers consistent and motivated throughout a long, often demoralising search."
-    ],
-    tech: ["Next.js", "FastAPI", "PostgreSQL", "Docker"],
-    links: {
-      demo: "N/A",
-      code: "N/A"
-    },
-    featured: true,
-    status: "building",
-    image: "/githired.png",
-    details: {
-      overview: "GitHired is a complete job-search platform built for developers. It brings every part of the job-hunt workflow into one place — discovering fresh postings before the competition piles up, managing a Kanban application pipeline, tracking warm referrals, scoring resumes against JDs with an ML engine, running full AI voice mock interviews, building AI-generated study plans, logging DSA practice, and maintaining streaks with a gamification system. An AI voice agent called Pilot reads your pipeline and proactively surfaces the 3–5 highest-leverage actions for today.",
-      whyBuilt: [
-        "Job hunting for developers is fragmented across spreadsheets, browser tabs, and reminder apps with no single tool that handles discovery, tracking, prep, and follow-ups together.",
-        "Most resume scorers are keyword-match only — wanted to build one with real semantic understanding using sentence embeddings and ontology coverage.",
-        "Mock interviews exist but require scheduling; wanted an on-demand, fully AI-driven voice interview loop that generates role-specific questions and scores every answer.",
-        "Consistency is the hardest part of a long job search — gamification (XP, streaks, daily quests) was a deliberate design choice to solve the motivation problem."
-      ],
-      features: [
-        "Fresh Job Finder — aggregates LinkedIn, Indeed, Naukri, Glassdoor via JSearch + Adzuna with freshness scoring (< 6h / 6–24h / 24–72h / 72h+) and resume match % lazy-loaded per card",
-        "One-click Apply & Track — opens job in new tab, auto-creates an application entry with the JD saved, duplicate applies blocked (HTTP 409)",
-        "Application Pipeline — Kanban board: Applied → Screening → Interview → Offer / Rejected / Ghosted with time-aware nudges",
-        "Referral Tracker — 4-stage pipeline with one-click Gemini-drafted LinkedIn referral message",
-        "ATS Resume Scorer — ML engine scoring across 8 dimensions: keyword placement, semantic match (Word2Vec + MiniLM), ontology coverage, experience fit, education, section completeness",
-        "AI Mock Interview — full voice loop: Ollama generates questions, ElevenLabs reads them aloud, Groq Whisper transcribes answers, Gemini scores each response with a full performance report",
-        "AI Voice Agent (Pilot) — text or voice; reads your pipeline, surfaces daily priorities, drafts follow-ups and referral messages hands-free",
-        "AI Study Plan — generates a structured revision tree for a target role; track progress per topic",
-        "DSA Practice — log attempts, paste solutions, get instant AI feedback on complexity and optimizations",
-        "Gamification — XP & levels, daily quests, streak freeze tokens, bronze-to-platinum achievements"
-      ],
-      techCategories: [
-        { name: "Frontend", items: ["Next.js 14 App Router", "TypeScript", "Tailwind CSS", "TanStack Query v5"] },
-        { name: "Backend", items: ["Python 3.12", "FastAPI", "asyncpg", "Alembic", "APScheduler"] },
-        { name: "Database", items: ["PostgreSQL 16"] },
-        { name: "AI — LLM", items: ["Google Gemini 2.5 Flash", "Ollama / llama3"] },
-        { name: "AI — Voice", items: ["ElevenLabs TTS", "Groq Whisper STT"] },
-        { name: "AI — ML (ATS)", items: ["scikit-learn", "Word2Vec", "MiniLM sentence embeddings"] },
-        { name: "Job APIs", items: ["JSearch (RapidAPI)", "Adzuna"] },
-        { name: "Auth & Email", items: ["Google OAuth 2.0", "Resend"] }
-      ],
-      challenges: [
-        {
-          title: "Challenge: Keeping job freshness accurate across multiple APIs",
-          description: "JSearch and Adzuna return job postings at different latencies and with inconsistent timestamp formats. Built a normalisation layer that converts all timestamps to a unified freshness score and tracks velocity (rate of new applicants since first cached) independently of the raw posting time."
-        },
-        {
-          title: "Challenge: ML ATS scorer cold-start with no user resume",
-          description: "Lazy-loading ATS scores per job card requires a resume to already be on file. Implemented a progressive disclosure pattern — cards show a 'Scan' CTA instead of a score, and the first scan also stores the resume for all future lazy-loads in that session."
-        },
-        {
-          title: "Challenge: Voice interview loop latency",
-          description: "ElevenLabs TTS + Groq Whisper STT + Ollama question generation introduced 4–6 s round-trip latency per exchange. Solved by streaming TTS audio in chunks while the next question is pre-generated in the background, reducing perceived wait time to under 1.5 s."
-        }
-      ],
-      impact: [
-        "End-to-end full-stack AI product covering job discovery, application tracking, resume scoring, mock interviews, study planning, and gamification in one platform",
-        "ML-powered ATS scorer with semantic understanding via MiniLM sentence embeddings — goes beyond simple keyword matching",
-        "Full AI voice interview loop built on open-source (Ollama) and API-based (ElevenLabs, Groq) components with per-answer scoring and performance reports",
-        "Gamification layer designed to sustain motivation across a months-long job search"
-      ],
-      futurePlans: [
-        "Add company research panel — auto-pull Glassdoor culture data and recent news for an interviewed company",
-        "Browser extension to auto-populate the tracker when applying directly on job boards",
-        "Team / cohort mode — friends studying for the same role can share study plans and compete on XP leaderboards"
-      ]
-    }
-  },
-  {
     title: "GitTalk AI",
     slug: "gitTalk-ai",
     date: "Oct 2024",
@@ -222,11 +227,11 @@ export const PROJECTS: Project[] = [
     status: "live",
     image: "/talk-to-github.png",
     details: {
-      overview: "GitTalk AI transforms how developers understand codebases. Paste any GitHub repo URL and instantly start chatting with its code — ask about architecture, find bugs, get security reviews, or understand how any part works. It uses a RAG (Retrieval-Augmented Generation) pipeline to ingest repositories, chunk and index the code, and provide accurate, context-aware answers grounded in the actual source code — not hallucinations.",
+      overview: "GitTalk AI transforms how developers understand codebases. Paste any GitHub repo URL and instantly start chatting with its code, ask about architecture, find bugs, get security reviews, or understand how any part works. It uses a RAG (Retrieval-Augmented Generation) pipeline to ingest repositories, chunk and index the code, and provide accurate, context-aware answers grounded in the actual source code, not hallucinations.",
       whyBuilt: [
-        "Every developer has faced the pain of onboarding onto a new codebase — scrolling through hundreds of files, trying to piece together how things connect.",
+        "Every developer has faced the pain of onboarding onto a new codebase, scrolling through hundreds of files, trying to piece together how things connect.",
         "Documentation is often outdated or missing.",
-        "I wanted a tool where you could simply ask 'how does authentication work in this repo?' and get an answer that references the actual files, functions, and architecture — like having a senior engineer who's already read every line of code."
+        "I wanted a tool where you could simply ask 'how does authentication work in this repo?' and get an answer that references the actual files, functions, and architecture, like having a senior engineer who's already read every line of code."
       ],
       features: [
         "Chat with any GitHub repo: public repos instantly, private repos via GitHub App OAuth",
@@ -249,7 +254,7 @@ export const PROJECTS: Project[] = [
       challenges: [
         {
           title: "Challenge: GitHub API rate limiting on shared hosting",
-          description: "Render's shared IPs get 403'd by GitHub's API almost immediately. My initial accessibility check treated any non-200 as 'repo not found,' breaking all repos. Solution: Implemented a three-state check (True/False/None) — None (rate-limited) skips the pre-check and tries ingesting directly, rather than failing."
+          description: "Render's shared IPs get 403'd by GitHub's API almost immediately. My initial accessibility check treated any non-200 as 'repo not found,' breaking all repos. Solution: Implemented a three-state check (True/False/None), None (rate-limited) skips the pre-check and tries ingesting directly, rather than failing."
         },
         {
           title: "Challenge: Memory constraints (512MB free tier)",
@@ -261,17 +266,17 @@ export const PROJECTS: Project[] = [
         }
       ],
       impact: [
-        "Full-stack AI product built end-to-end — from RAG pipeline design to production deployment",
+        "Full-stack AI product built end-to-end: from RAG pipeline design to production deployment",
         "Sub-5-second response for most queries on indexed repos with streaming output",
-        "Hybrid retrieval outperforms pure vector search — exact function names and error messages that semantic search misses are caught by BM25",
+        "Hybrid retrieval outperforms pure vector search: exact function names and error messages that semantic search misses are caught by BM25",
         "Production-deployed on free-tier infrastructure (Render + Vercel) with memory-optimized architecture fitting within 512MB",
-        "Secure by design — GitHub App with granular repo permissions, rate limiting on all endpoints, SVG sanitization for rendered diagrams, input validation and XSS prevention"
+        "Secure by design: GitHub App with granular repo permissions, rate limiting on all endpoints, SVG sanitization for rendered diagrams, input validation and XSS prevention"
       ],
       futurePlans: [
-        "Support for larger repositories — incremental ingestion and smarter chunking to handle monorepos beyond the current 750K token limit",
-        "Multi-repo conversations — chat across multiple related repos simultaneously (e.g., frontend + backend)",
-        "Code generation mode — generate PRs and patches directly from chat suggestions",
-        "Self-hosted option — Docker Compose setup for teams who want to run it on their own infrastructure with their own API keys"
+        "Support for larger repositories: incremental ingestion and smarter chunking to handle monorepos beyond the current 750K token limit",
+        "Multi-repo conversations: chat across multiple related repos simultaneously (e.g., frontend + backend)",
+        "Code generation mode: generate PRs and patches directly from chat suggestions",
+        "Self-hosted option: Docker Compose setup for teams who want to run it on their own infrastructure with their own API keys"
       ]
     }
   },
@@ -302,7 +307,7 @@ export const PROJECTS: Project[] = [
       ],
       features: [
         "Shareable pastes with optional time-based expiration (TTL)",
-        "View count limits — paste auto-deletes after N views",
+        "View count limits: paste auto-deletes after N views",
         "Syntax highlighting for multiple languages",
         "Clipboard integration for one-click copy",
         "Real-time form validation with error feedback",
@@ -343,7 +348,7 @@ export const PROJECTS: Project[] = [
     date: "Feb 2024",
     description: [
       "Built a full-stack AI-powered fashion e-commerce platform to solve the problem of generic shopping experiences by delivering personalized product recommendations and content-driven discovery.",
-      "Implemented machine learning–based personalization and a smart bundling system that analyzes user behavior to recommend complementary products and generate AI-driven fashion blog content tailored to different generations.",
+      "Implemented machine learning-based personalization and a smart bundling system that analyzes user behavior to recommend complementary products and generate AI-driven fashion blog content tailored to different generations.",
       "Developed a responsive, intuitive frontend and a scalable backend to ensure secure data handling, smooth user interactions, and efficient end-to-end shopping workflows."
     ],
     tech: ["Python", "Django", "SQLite", "HTML5", "CSS3", "JavaScript", "Bootstrap", "Docker"],
@@ -379,7 +384,7 @@ export const PROJECTS: Project[] = [
       challenges: [
         {
           title: "Challenge: Cold Start Problem in Recommendations",
-          description: "New users had no behavior data for personalization. Solved by implementing a hybrid approach — combining content-based filtering (product attributes) with collaborative filtering (user behavior) and falling back to popularity-based recommendations for new users."
+          description: "New users had no behavior data for personalization. Solved by implementing a hybrid approach, combining content-based filtering (product attributes) with collaborative filtering (user behavior) and falling back to popularity-based recommendations for new users."
         }
       ],
       impact: [
@@ -413,10 +418,10 @@ export const PROJECTS: Project[] = [
     status: "completed",
     image: "/hms.png",
     details: {
-      overview: "A full-stack Hospital Management System designed to digitize and streamline hospital workflows. The system provides appointment scheduling, patient record management, and administrative oversight — all secured with JWT-based authentication and role-based access control for admins, doctors, and patients.",
+      overview: "A full-stack Hospital Management System designed to digitize and streamline hospital workflows. The system provides appointment scheduling, patient record management, and administrative oversight, all secured with JWT-based authentication and role-based access control for admins, doctors, and patients.",
       whyBuilt: [
         "Hospitals still rely on manual processes for scheduling and record management.",
-        "CDAC capstone project — wanted to build something impactful with real-world applicability.",
+        "CDAC capstone project: wanted to build something impactful with real-world applicability.",
         "Needed to implement complex role-based access patterns with Spring Security and JWT.",
         "Wanted to demonstrate full-stack capabilities with React and Spring Boot."
       ],
@@ -510,7 +515,7 @@ export const EDUCATION: Education[] = [
   {
     school: "Centre for Development of Advanced Computing",
     degree: "Post Graduate Diploma in Advance Computing",
-    duration: "Aug 2024 — Feb 2025",
+    duration: "Aug 2024 - Feb 2025",
     location: "Pune, India",
     grades: "Percentage: 72%"
   },
@@ -526,13 +531,35 @@ export const EDUCATION: Education[] = [
 // Experience - Add your work experience here
 export const EXPERIENCE: Experience[] = [
   {
+    company: "Gauri Technologies",
+    role: "AI & ML Consultant",
+    duration: "Aug 2026 - Present",
+    location: "Pune, India",
+    type: "Contract",
+    current: true,
+    logo: "/gauri-logo.png",
+    links: {
+      website: "https://www.gauri.com/",
+      linkedin: "https://www.linkedin.com/company/gauri-ltd/"
+    },
+    description: [
+      "Setu, Gauri's Enterprise AI Automation Platform: Enhanced the multimodal AI pipelines of this in-house multi-tenant SaaS product, used by many customers, using GPT-4o Vision, Claude, and Azure Document Intelligence to automate email-to-SAP and warrant document processing for Salesforce, achieving 94% field-level purchase order extraction accuracy across 2,000+ documents.",
+      "Setu, Learning & Entity Resolution: Leveraged RAG-based correction learning from human feedback and hybrid entity resolution (customer and item matching) so the pipeline stops repeating past mistakes and maps extracted data to the right SAP records.",
+      "Culligan GenAI Platform: Developed and deployed an AI-powered case classification service using Python, FastAPI, and Azure OpenAI, integrating Salesforce Platform Events via gRPC Pub/Sub to process 800+ cases/day.",
+      "AI Evaluation: Built a DeepEval-based AI evaluation suite, validating 92% classification accuracy across 1,000 labeled cases.",
+      "AI Security & Guardrails: Implemented PII redaction using Presidio and spaCy, alongside LLM guardrails, confidence-based validation, output sanitization, and human-in-the-loop workflows, routing 15% of cases for human review and reducing incorrect automated updates by 30%.",
+      "Multi-Agent Framework: Architected a reusable multi-agent orchestration layer (agent registry, Strategy pattern, idempotent processing, failure isolation) supporting 4 agents, cutting new-agent integration from 5 days to 2."
+    ],
+    tech: ["Python", "FastAPI", "Azure OpenAI", "GPT-4o", "Claude", "Azure Document Intelligence", "Presidio", "spaCy", "DeepEval", "gRPC", "PostgreSQL", "Salesforce", "Azure", "Docker"]
+  },
+  {
     company: "IQ Innovation Hub LLP",
     role: "Software Engineer",
-    duration: "May 2025 — Present",
+    duration: "May 2025 - July 2026",
     location: "Pune, India",
     type: "Full-time",
-    current: true,
-    logo: "/iq-logo.png", 
+    current: false,
+    logo: "/iq-logo.png",
     links: {
       website: "https://www.iqinnovationhub.com/",
       linkedin: "https://linkedin.com/company/iqinnovationhub"
@@ -555,20 +582,20 @@ export const EXPERIENCE: Experience[] = [
         label: "AI Track",
         icon: "🤖",
         description: [
-          "Built an agentic meeting intelligence system with 2 pipelines — pre-recorded ingestion and a live Zoom/Teams bot — generating summaries, decisions, task assignments, and risk analysis with 92%+ accuracy across 100+ sessions.",
-          "Developed a LangGraph-powered Excel chatbot using Pinecone, hybrid search (BM25 + vector), and Cohere reranking, cutting incorrect answers by 60% over single-vector baseline.",
-          "Engineered a LangChain document extraction pipeline achieving 99% accuracy on non-standard and complex PDF formats.",
-          "Implemented guardrails, input validation, and hallucination reduction across all GenAI services, cutting invalid outputs by 45% and token spend by 30%.",
-          "Containerized production AI services using Docker and integrated CI/CD pipelines, reducing deployment time by 40% and ensuring reproducible environments."
+          "Enterprise RAG Platform: Developed production-grade RAG solutions using LangChain, Azure OpenAI, Qdrant, and Neo4j, enabling natural language querying over enterprise knowledge repositories with contextual and citation-backed responses.",
+          "Knowledge Retrieval: Designed hybrid retrieval pipelines combining vector search, knowledge graphs, reranking, and contextual enrichment, improving response relevance by 40% while reducing hallucinated responses.",
+          "AI Data Pipelines: Engineered asynchronous document ingestion and processing pipelines using FastAPI, Celery, Redis, IBM Docling, and Azure Document Intelligence, reducing document re-indexing time by 96%.",
+          "Agentic AI Systems: Developed LangGraph-based multi-agent workflows with tool calling, conversational memory, task orchestration, and hybrid retrieval (BM25 + Pinecone), improving answer precision by 45%.",
+          "Production AI Operations: Improved AI application reliability and security through rate limiting, audit logging, and Langfuse-based LLM observability, reducing API failures by 40% while maintaining 99.9% service availability."
         ]
       }
     ],
-    tech: ["Spring Boot", "FastAPI", "Java", "Python", "PostgreSQL", "Redis", "LangChain", "LangGraph", "CrewAI", "Azure", "gRPC", "GraphQL", "Docker"]
-  }
+    tech: ["Spring Boot", "FastAPI", "Java", "Python", "PostgreSQL", "Redis", "LangChain", "LangGraph", "Azure OpenAI", "Qdrant", "Neo4j", "Pinecone", "Celery", "Langfuse", "Azure", "gRPC", "GraphQL", "Docker"]
+  },
   /*{
     company: "Upsurge Labs",
     role: "Backend Developer Intern",
-    duration: "June 2025 — July 2025",
+    duration: "June 2025 - July 2025",
     location: "Bangalore, India (On-Site)",
     type: "Internship",
     current: false,

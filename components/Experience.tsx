@@ -30,6 +30,16 @@ const DIRECT_ICON_MAP: Record<string, string> = {
   'Razorpay & UPI': 'https://cdn.simpleicons.org/razorpay',
   'shadcn/ui': 'https://cdn.simpleicons.org/shadcnui',
   'Gemini API': 'https://cdn.simpleicons.org/googlegemini',
+  'Claude': '/tech/claude.svg',
+  'Azure OpenAI': '/tech/azure.svg',
+  'GPT-4o': '/tech/openai.svg',
+  'Salesforce': '/tech/salesforce.svg',
+  'spaCy': '/tech/spacy.svg',
+  'Azure Document Intelligence': '/tech/azure.svg',
+  'Presidio': '/tech/microsoft.svg',
+  'Qdrant': 'https://cdn.simpleicons.org/qdrant',
+  'Neo4j': 'https://cdn.simpleicons.org/neo4j',
+  'Celery': 'https://cdn.simpleicons.org/celery',
   'Django': 'https://cdn.simpleicons.org/django/FFFFFF',
   'GraphQL': 'https://cdn.simpleicons.org/graphql',
   'Bucket4j': 'https://cdn.simpleicons.org/spring/FFFFFF',
@@ -133,7 +143,7 @@ const Experience: React.FC = () => {
                             {/* Company Logo */}
                             <div className="w-12 h-12 rounded-lg bg-zinc-800 border border-zinc-700 flex items-center justify-center overflow-hidden shrink-0">
                               {exp.logo ? (
-                                <img src={exp.logo} alt={exp.company} className="w-full h-full object-cover" />
+                                <img src={exp.logo} alt={exp.company} className="w-full h-full object-contain p-1" />
                               ) : (
                                 <Briefcase className="w-6 h-6 text-zinc-500" />
                               )}

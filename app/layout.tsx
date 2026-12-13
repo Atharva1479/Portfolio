@@ -104,10 +104,10 @@ export default function RootLayout({
                             'https://www.linkedin.com/in/atharva-jamdar/',
                             'https://twitter.com/its_atharva18',
                         ],
-                        jobTitle: 'Full Stack Developer & Gen AI Dev',
+                        jobTitle: 'AI & ML Consultant',
                         worksFor: {
                             '@type': 'Organization',
-                            name: 'IQ Innovation Hub LLP',
+                            name: 'Gauri Technologies',
                         },
                         description:
                             'Full Stack Developer & AI Engineer specializing in Agentic AI, RAG Systems, and scalable web applications.',
